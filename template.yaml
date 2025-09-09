@@ -1,0 +1,18 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: "my first AWS CF Template"
+Resources:
+  RajaEc2:
+    Type: AWS::EC2::Instance
+    Properties: 
+      ImageId: ami-06883c95d78ea3e7a
+      KeyName: ec2-login
+      InstanceType: t3.micro
+      SubnetId:  subnet-026e22f2a7ad9a8ac
+      SecurityGroupIds:
+        -  sg-070b7f1c7431b184f
+      Tags:
+        - Key: Name
+          Value: RajaInstance
+        - Key: Fix
+          Value: Dummy
+        
